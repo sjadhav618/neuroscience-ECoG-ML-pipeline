@@ -1,7 +1,7 @@
 # Neural Decoding of Naturalistic Behavior from iEEG
 ### AJILE12 Dataset · Butterworth Filter · L2 Logistic Regression
 
-*Neuromatch Academy — Computational Neuroscience Capstone Project 2025*
+*Computational Neuroscience Capstone Project 2026*
 
 ---
 
