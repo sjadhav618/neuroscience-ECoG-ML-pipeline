@@ -1,4 +1,4 @@
-# Neural Decoding of Naturalistic Behavior from iEEG
+# Neural Decoding of Naturalistic Behavior from ECoG
 ### AJILE12 Dataset · Butterworth Filter · L2 Logistic Regression
 
 *Computational Neuroscience Capstone Project 2026*
@@ -24,7 +24,7 @@ But the more interesting finding is *why* it worked — and what the signal was 
 
 ### 1. High-accuracy naturalistic decoding
 A simple pipeline — Butterworth bandpass filter → band power features → L2 logistic regression —
-achieves **84–96% accuracy** (5-fold CV) for TV vs Sleep/Rest across all participants.
+achieves **84–96% accuracy** (5-fold Cross Validation) for TV vs Sleep/Rest across all participants.
 
 ### 2. The confound: wakefulness, not vision
 We predicted the **canonical visual signature**: occipital alpha *suppression* + high-gamma increase.
